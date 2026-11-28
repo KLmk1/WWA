@@ -7,10 +7,14 @@ export class ApiError extends Error {
 }
 
 export async function api(path, { method = 'GET', body, signal } = {}) {
-  const timeout = AbortSignal.timeout(10000); // 10 секунд
+  const timeout = AbortSignal.timeout(10000);
   const combined = signal ? AbortSignal.any([signal, timeout]) : timeout;
 
-  const res = await fetch(`/api${path}`, {
+  // Если VITE_API_URL не задан (например, при использовании моков), 
+  // фолбеком будет относительный путь для локальной разработки
+  const baseUrl = import.meta.env.VITE_API_URL || '';
+
+  const res = await fetch(`${baseUrl}/api${path}`, {
     method,
     credentials: 'include',
     headers: body ? { 'Content-Type': 'application/json' } : undefined,
