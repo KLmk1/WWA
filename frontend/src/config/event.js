@@ -18,8 +18,8 @@ export const EVENT = {
 
   // TODO: поправьте цифры под реальный состав
   stats: [
-    { value: '40+', label: 'участников' },
-    { value: '8', label: 'команд в кубке' },
+    { value: '~', label: 'участников' },
+    { value: '~', label: 'команд в кубке' },
     { value: '~', label: 'номинаций' },
     { value: '~', label: 'вопросов в квизе' },
   ],
@@ -38,7 +38,7 @@ export const EVENT = {
 
   // Дедлайн 25 декабря — 26-го делаете жеребьевку, 27-го старт
   registration: [
-    { id: 'player', title: 'Участие в турнире', text: 'Анкета игрока: позиции, рейтинг и пожелания по команде.', url: 'https://forms.gle', deadline: 'до 25 декабря' },
+    { id: 'player', title: 'Участие в турнире', text: 'Анкета игрока: позиции, рейтинг и пожелания по команде.', url: 'https://docs.google.com/forms/d/e/1FAIpQLSdtd3vBSEngedYUxOlSy2wVoUTZoayGlUTGkQX8PDrwRLxTLg/viewform?usp=dialog', deadline: 'до 25 декабря' },
     { id: 'nominees', title: 'Предложить номинантов', text: 'Кого и за что вы бы номинировали на WWAwards? Идеи принимаются анонимно.', url: './awards', deadline: 'до 28 декабря' },
   ],
   discordInvite: 'https://discord.gg',
