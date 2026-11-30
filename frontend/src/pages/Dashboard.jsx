@@ -267,7 +267,7 @@ export default function Dashboard() {
             </span>
 
             <span className="flex items-center gap-2 rounded-xl bg-[#5865F2] px-5 py-2.5 font-semibold text-white">
-              Открыть Discord
+              Открыть
               <img
                 src="https://static.vecteezy.com/system/resources/thumbnails/023/741/066/small/discord-logo-icon-social-media-icon-free-png.png"
                 alt="Discord"
