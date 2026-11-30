@@ -411,3 +411,21 @@
   backdrop-filter: blur(4px) saturate(1.3);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
 }
+
+
+
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y proximity;
+}
+
+section[id] {
+  scroll-snap-align: start;
+  scroll-snap-stop: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
